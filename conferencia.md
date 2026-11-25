@@ -1,8 +1,8 @@
-# Autoplan — relação conferida em 23/11/2026
+# Autoplan — relação conferida em 24/11/2026
 
-65 notas; 62 processos identificados; 28 pagamentos comprovados; dez notificações pendentes.
+65 notas; 62 processos identificados e consultados individualmente; 28 pagamentos comprovados; sete notificações com providências pendentes; seis notas aguardando assinatura; duas em reanálise.
 
-Consulta individual dos 62 processos identificados, incluindo os já enviados. Dez comprovantes bancários novos foram lidos e confirmam transferências concluídas em 18/11/2026. Os 18 pagamentos comprovados anteriormente mantêm seus anexos nos autos. A nota 818 tem apenas metadados acessíveis; pagamento não confirmado. As notas 397, 536 e 167.642 continuam sem vinculação segura. Destinos agendados não equivalem à localização atual.
+Consulta dos processos criados ou movimentados por Lucas, incluindo os já enviados. Não foram encontrados novos comprovantes nos processos pendentes. Os pagamentos confirmados anteriormente mantêm seus anexos nos autos. A nota 818 tem conteúdo restrito e pagamento não confirmado; 397, 536 e 167.642 permanecem sem vinculação segura. Destino de transferência agendada não equivale à localização atual.
 
 ## SME / Administrativo
 
@@ -77,6 +77,7 @@ Consulta individual dos 62 processos identificados, incluindo os já enviados. D
 |---|---|---|---|---|
 | 167.944 | PMTF-PR-99420/2026 | Aguardando análise do Controle | — | Acompanhar a análise do Controle e atender eventual notificação antes do encaminhamento à Contabilidade. |
 | 754 | PMTF-PR-95507/2026 | Em reanálise no Controle | Notificação anterior: anexar relatório sobre o defeito do veículo e o local onde permaneceu parado. Relatório anexado na página 130; devolvido ao Controle em 18/11 para reanálise. | Acompanhar a reanálise do Controle após o relatório anexado na página 130; atender eventual nova exigência. |
+| 168.287 | PMTF-PR-97230/2026 | Em reanálise no Controle | Notificação anterior: conferir a numeração da NF no relatório e o empenho anexado. Novo relatório na página 90 e empenho na página 93; reenviado ao Controle em 24/11 às 15:17 para reanálise. | Acompanhar a reanálise do Controle após a reapresentação do relatório e do empenho; atender eventual nova exigência. |
 | 836 | PMTF-PR-98742/2026 | Aguardando análise do Controle | — | Acompanhar a análise do Controle e atender eventual notificação antes do encaminhamento à Contabilidade. |
 | 168.212 | PMTF-PR-98741/2026 | Aguardando análise do Controle | — | Acompanhar a análise do Controle e atender eventual notificação antes do encaminhamento à Contabilidade. |
 | 843 | PMTF-PR-98876/2026 | Aguardando análise do Controle | — | Acompanhar a análise do Controle e atender eventual notificação antes do encaminhamento à Contabilidade. |
@@ -90,9 +91,8 @@ Consulta individual dos 62 processos identificados, incluindo os já enviados. D
 | Nota fiscal | Processo | Situação | Motivo da notificação | Próxima providência |
 |---|---|---|---|---|
 | 805 | PMTF-PR-87740/2026 | Arquivado sem pagamento confirmado | — | Verificar o motivo do arquivamento e eventual processo substituto; não considerar pago somente pelo arquivamento. |
-| 168.287 | PMTF-PR-97230/2026 | Notificado pelo Controle | Verificar a numeração da Nota Fiscal informada no relatório de acompanhamento do contrato; Verificar a Nota de Empenho anexada, tendo em vista que não corresponde ao processo em análise. | Corrigir a numeração da NF no relatório de acompanhamento do contrato e substituir a nota de empenho pela correspondente ao processo; conferir as assinaturas e reenviar para análise. |
-| 168.209 | PMTF-PR-98739/2026 | Notificado pelo Controle | Favor, descriminar no relatório de acompanhamento do contrato, conforme CI nº 26/2026 - CGM. | Detalhar o relatório de acompanhamento do contrato conforme a CI nº 26/2026 da CGM; conferir as assinaturas e reenviar ao Controle. |
-| 833 | PMTF-PR-98738/2026 | Notificado pelo Controle | Favor, descriminar no relatório de acompanhamento do contrato, conforme CI nº 26/2026 - CGM. | Detalhar o relatório de acompanhamento do contrato conforme a CI nº 26/2026 da CGM; conferir as assinaturas e reenviar ao Controle. |
+| 168.209 | PMTF-PR-98739/2026 | Assinatura pendente | Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 96; aguardando assinatura do fiscal e reanálise. | Concluir a assinatura de Vancarlos Rodrigues de Almeida no relatório reapresentado e acompanhar a efetivação da transferência agendada para a Controladoria. |
+| 833 | PMTF-PR-98738/2026 | Assinatura pendente | Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 105; aguardando assinatura do fiscal e reanálise. | Concluir a assinatura de Vancarlos Rodrigues de Almeida no relatório reapresentado e acompanhar a efetivação da transferência agendada para a Controladoria. |
 | 845 | PMTF-PR-101096/2026 | Assinatura pendente | — | Concluir as assinaturas pendentes e acompanhar a efetivação da transferência para SME/Frotas. |
 | 168.281 | PMTF-PR-101068/2026 | Assinatura pendente | — | Concluir as assinaturas pendentes e acompanhar a efetivação da transferência para SME/Frotas. |
 
@@ -104,13 +104,7 @@ Consulta individual dos 62 processos identificados, incluindo os já enviados. D
 | 830 | PMTF-PR-97899/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
 | 832 | PMTF-PR-98606/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
 | 168.227 | PMTF-PR-98814/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
+| 835 | PMTF-PR-98740/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
+| 168.204 | PMTF-PR-98672/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
 | 831 | PMTF-PR-98659/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
 | 168.202 | PMTF-PR-98651/2026 | Na Tesouraria, sem pagamento confirmado | — | Acompanhar a programação de pagamento na Tesouraria da Educação e solicitar o comprovante bancário após a quitação. |
-
-## SEFIN / Gabinete
-
-| Nota fiscal | Processo | Situação | Motivo da notificação | Próxima providência |
-|---|---|---|---|---|
-| 835 | PMTF-PR-98740/2026 | No Gabinete da SEFIN, sem pagamento confirmado | — | Aguardar a autorização ou o despacho do Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação. |
-| 168.204 | PMTF-PR-98672/2026 | No Gabinete da SEFIN, sem pagamento confirmado | — | Aguardar a autorização ou o despacho do Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação. |
-
