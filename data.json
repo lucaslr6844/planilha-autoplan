@@ -10,7 +10,8 @@
     "locationChecked": "24/11/2026",
     "igovState": null,
     "previousLocation": "SME / Administrativo",
-    "locationEvidenceDate": "11/05/2026"
+    "locationEvidenceDate": "11/05/2026",
+    "value": null
   },
   {
     "note": "397",
@@ -19,7 +20,8 @@
     "status": "Não localizado com segurança",
     "location": "Não identificada",
     "evidence": "Sem correspondência confirmada na relação de processos criados por Lucas nem nas buscas complementares pelo título e pelo conteúdo dos documentos da Autoplan, com as variações pesquisadas. Isso não prova inexistência do processo ou ausência de pagamento.",
-    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura."
+    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura.",
+    "value": null
   },
   {
     "note": "166.782",
@@ -39,7 +41,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "10/11/2026",
-    "notificationDate": "03/11/2026 11:04:50"
+    "notificationDate": "03/11/2026 11:04:50",
+    "value": "2.226,50",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "507",
@@ -59,7 +63,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "10/11/2026",
-    "notificationDate": "03/11/2026 11:09:58"
+    "notificationDate": "03/11/2026 11:09:58",
+    "value": "2.000,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "536",
@@ -68,7 +74,8 @@
     "status": "Não localizado com segurança",
     "location": "Não identificada",
     "evidence": "Sem correspondência confirmada na relação de processos criados por Lucas nem nas buscas complementares pelo título e pelo conteúdo dos documentos da Autoplan, com as variações pesquisadas. Isso não prova inexistência do processo ou ausência de pagamento.",
-    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura."
+    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura.",
+    "value": null
   },
   {
     "note": "551",
@@ -88,7 +95,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "17/08/2026",
-    "notificationDate": "17/08/2026 14:00:58"
+    "notificationDate": "17/08/2026 14:00:58",
+    "value": "4.770,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "613",
@@ -102,7 +111,9 @@
     "igovState": null,
     "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "200,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "167.186",
@@ -122,7 +133,9 @@
     "notificationReason": "Histórico de notificação já ultrapassado pela tramitação: anexar fotografia e cotação de Compras. Documentos e despachos incluídos; ",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
-    "paymentNetValue": "246,01"
+    "paymentNetValue": "246,01",
+    "value": "249,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "167.368",
@@ -142,7 +155,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "27/10/2026",
-    "notificationDate": "24/09/2026 09:45:51"
+    "notificationDate": "24/09/2026 09:45:51",
+    "value": "5.297,51",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "167.642",
@@ -151,7 +166,8 @@
     "status": "Não localizado com segurança",
     "location": "Não identificada",
     "evidence": "Sem correspondência confirmada na relação de processos criados por Lucas nem nas buscas complementares pelo título e pelo conteúdo dos documentos da Autoplan, com as variações pesquisadas. Isso não prova inexistência do processo ou ausência de pagamento.",
-    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura."
+    "action": "Conferir o número completo da nota e fornecer seu PDF, valor ou número do processo para identificação segura.",
+    "value": null
   },
   {
     "note": "735",
@@ -170,7 +186,9 @@
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
-    "paymentNetValue": "165,96"
+    "paymentNetValue": "165,96",
+    "value": "180,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "167.944",
@@ -187,7 +205,9 @@
     "documentCheckedAt": null,
     "evidenceCheckedAt": null,
     "partsCheckedAt": null,
-    "locationEvidenceDate": "18/11/2026"
+    "locationEvidenceDate": "18/11/2026",
+    "value": "2.230,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "758",
@@ -206,7 +226,9 @@
     "paymentDate": "13/11/2026",
     "paymentNet": "626,96",
     "paymentCheckedAt": "13/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "680,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "757",
@@ -223,7 +245,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "511,71",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "555,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.008",
@@ -243,7 +267,9 @@
     "paymentDate": "13/11/2026",
     "paymentNet": "2.616,92",
     "paymentCheckedAt": "13/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "2.648,70",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.007",
@@ -260,7 +286,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "3.208,04",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "3.247,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "756",
@@ -277,7 +305,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "1.475,20",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "1.600,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.005",
@@ -297,7 +327,9 @@
     "paymentDate": "13/11/2026",
     "paymentNet": "1.689,48",
     "paymentCheckedAt": "13/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "1.710,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.004",
@@ -318,7 +350,9 @@
     "notificationCheckedAt": "13/11/2026",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
-    "paymentNetValue": "2.001,94"
+    "paymentNetValue": "2.001,94",
+    "value": "2.026,25",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "754",
@@ -338,7 +372,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "18/11/2026",
-    "notificationDate": "17/11/2026 09:56:31"
+    "notificationDate": "17/11/2026 09:56:31",
+    "value": "3.840,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "775",
@@ -352,7 +388,9 @@
     "igovState": null,
     "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "300,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "807",
@@ -366,7 +404,9 @@
     "igovState": null,
     "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "04/11/2026"
+    "locationEvidenceDate": "04/11/2026",
+    "value": "1.500,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "805",
@@ -380,7 +420,9 @@
     "igovState": null,
     "previousLocation": "SME / PA",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "22/10/2026"
+    "locationEvidenceDate": "22/10/2026",
+    "value": "1.020,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.087",
@@ -400,7 +442,9 @@
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "18/11/2026",
-    "notificationDate": "18/11/2026 17:02:53"
+    "notificationDate": "18/11/2026 17:02:53",
+    "value": "2.230,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "777",
@@ -417,7 +461,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "313,48",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "340,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "776",
@@ -437,7 +483,9 @@
     "notificationReason": "Considerando a justificativa apresentada para a realização da troca antecipada de óleo, solicita-se esclarecer qual problema foi identificado no veículo que motivou a antecipação da manutenção, bem como apresentar documentos, relatórios técnicos ou outros registros que comprovem os indícios de possível alteração na qualidade do combustível utilizado, conforme informado na justificativa apresentada.",
     "notificationCheckedAt": "16/11/2026",
     "locationEvidenceDate": "16/11/2026",
-    "notificationDate": "13/11/2026 15:28:24"
+    "notificationDate": "13/11/2026 15:28:24",
+    "value": "1.100,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.058",
@@ -451,7 +499,9 @@
     "igovState": null,
     "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "04/11/2026"
+    "locationEvidenceDate": "04/11/2026",
+    "value": "600,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "774",
@@ -465,7 +515,9 @@
     "igovState": null,
     "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
     "locationCheckedAt": "16/11/2026",
-    "locationEvidenceDate": "04/11/2026"
+    "locationEvidenceDate": "04/11/2026",
+    "value": "970,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.057",
@@ -482,7 +534,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "469,30",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "475,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.055",
@@ -499,7 +553,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "2.465,55",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "2.495,50",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.054",
@@ -516,7 +572,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "4.841,20",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "4.900,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.053",
@@ -533,7 +591,9 @@
     "paymentDate": "11/11/2026",
     "paymentNet": "1.689,48",
     "documentCheckedAt": "11/11/2026 17:09",
-    "locationEvidenceDate": "11/11/2026"
+    "locationEvidenceDate": "11/11/2026",
+    "value": "1.710,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.099",
@@ -554,7 +614,9 @@
     "notificationCheckedAt": "13/11/2026",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
-    "paymentNetValue": "543,40"
+    "paymentNetValue": "543,40",
+    "value": "550,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "808",
@@ -573,7 +635,9 @@
     "partsCheckedAt": "16/11/2026 09:28",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
-    "paymentNetValue": "271,99"
+    "paymentNetValue": "271,99",
+    "value": "295,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "818",
@@ -585,7 +649,9 @@
     "action": "Solicitar acesso ao conteúdo ou à Tesouraria a confirmação do pagamento com o respectivo comprovante.",
     "locationChecked": "24/11/2026",
     "igovState": "Transferido",
-    "previousLocation": "SEFIN / Tesouraria Arquivo - Educação"
+    "previousLocation": "SEFIN / Tesouraria Arquivo - Educação",
+    "value": "2.175,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "821",
@@ -605,7 +671,9 @@
     "paymentDate": "13/11/2026",
     "paymentNet": "368,80",
     "paymentCheckedAt": "13/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "400,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "824",
@@ -625,7 +693,9 @@
     "paymentDate": "13/11/2026",
     "paymentNet": "553,20",
     "paymentCheckedAt": "13/11/2026",
-    "locationEvidenceDate": "13/11/2026"
+    "locationEvidenceDate": "13/11/2026",
+    "value": "600,00",
+    "valueSource": "Valor bruto registrado no título do processo nas conferências anteriores do iGov."
   },
   {
     "note": "168.199",
