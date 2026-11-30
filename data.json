@@ -132,7 +132,7 @@
     "documentCheckedAt": "16/11/2026 09:28",
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
-    "notificationReason": "Histórico de notificação já ultrapassado pela tramitação: anexar fotografia e cotação de Compras. Documentos e despachos incluídos; ",
+    "notificationReason": "Notificação anterior sobre fotografia e cotação de Compras. Documentos e despachos incluídos; tramitação concluída com pagamento comprovado.",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
     "paymentNetValue": "246,01",
@@ -351,7 +351,7 @@
     "documentCheckedAt": "16/11/2026 09:28",
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
-    "notificationReason": "Histórico de notificação já ultrapassado pela tramitação: valor empenhado menor que o valor a liquidar. Resposta anexada; o processo avançou para nota técnica, liquidação e Tesouraria.",
+    "notificationReason": "Notificação anterior: valor empenhado menor que o valor a liquidar. Resposta anexada; tramitação concluída com pagamento comprovado.",
     "notificationCheckedAt": "13/11/2026",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
@@ -615,7 +615,7 @@
     "documentCheckedAt": "16/11/2026 09:28",
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
-    "notificationReason": "Histórico de notificação já ultrapassado pela tramitação: anexar portaria do fiscal. Portaria anexada; ",
+    "notificationReason": "Notificação anterior sobre a portaria do fiscal. Portaria anexada; tramitação concluída com pagamento comprovado.",
     "notificationCheckedAt": "13/11/2026",
     "locationEvidenceDate": "19/11/2026",
     "paymentDate": "18/11/2026",
@@ -803,7 +803,7 @@
     "value": "450,00",
     "evidenceCheckedAt": "16/11/2026 09:28",
     "partsCheckedAt": "16/11/2026 09:28",
-    "notificationReason": "Notificação anterior: ausência do CRLV. CRLV anexado; processo atualmente na Tesouraria da Educação.",
+    "notificationReason": "Notificação anterior por ausência do CRLV. CRLV anexado; pagamento comprovado em 25/11/2026.",
     "notificationCheckedAt": "13/11/2026",
     "previousLocation": "SEFIN / Tesouraria - Educação",
     "locationEvidenceDate": "26/11/2026",
@@ -1013,7 +1013,7 @@
     "previousLocation": "SME / PA",
     "locationEvidenceDate": "27/11/2026",
     "locationChecked": "30/11/2026",
-    "notificationReason": "Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 96; aguardando assinatura do fiscal e reanálise.",
+    "notificationReason": "Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 96; nota técnica do Controle anexada e processo encaminhado à Contabilidade em 27/11.",
     "notificationDate": "23/11/2026 10:15:05"
   },
   {
@@ -1034,7 +1034,7 @@
     "previousLocation": "SME / PA",
     "locationEvidenceDate": "27/11/2026",
     "locationChecked": "30/11/2026",
-    "notificationReason": "Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 105; aguardando assinatura do fiscal e reanálise.",
+    "notificationReason": "Notificação de 23/11: detalhar o relatório de acompanhamento conforme a CI nº 26/2026 da CGM. Relatório reapresentado na página 105; nota técnica do Controle anexada e processo encaminhado à Contabilidade em 27/11.",
     "notificationDate": "23/11/2026 10:19:35"
   },
   {
