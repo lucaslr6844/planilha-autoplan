@@ -1147,7 +1147,12 @@
     "igovState": null,
     "locationEvidenceDate": "02/12/2026",
     "locationChecked": "02/12/2026",
-    "notificationReason": "Notificação anterior: discriminar o relatório de acompanhamento do contrato conforme a CI nº 26/2026-CGM. Relatório reapresentado, nota técnica do Controle e liquidação anexadas; processo no Gabinete da SEFIN."
+    "notificationReason": "Notificação anterior: discriminar o relatório de acompanhamento do contrato conforme a CI nº 26/2026-CGM. Relatório reapresentado, nota técnica do Controle e liquidação anexadas; processo no Gabinete da SEFIN.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "Controladoria / Análise PG",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.223",
@@ -1193,7 +1198,12 @@
     "previousLocation": "SEFIN / Contabilidade - Educação",
     "igovState": null,
     "locationEvidenceDate": "01/12/2026",
-    "locationChecked": "02/12/2026"
+    "locationChecked": "02/12/2026",
+    "lastSentDate": "26/11/2026",
+    "lastSentDestination": "Controladoria / Análise PG",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "845",
@@ -1209,7 +1219,12 @@
     "locationEvidenceDate": "01/12/2026",
     "igovState": null,
     "previousLocation": "SME / PA",
-    "notificationReason": "Notificação anterior: verificar o número do contrato nos documentos. Documentos reapresentados e nota técnica do Controle anexada; a pendência atual é informar o programa do FNDE à SEFIN."
+    "notificationReason": "Notificação anterior: verificar o número do contrato nos documentos. Documentos reapresentados e nota técnica do Controle anexada; a pendência atual é informar o programa do FNDE à SEFIN.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "Controladoria / Análise PG",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.281",
@@ -1241,7 +1256,12 @@
     "locationEvidenceDate": "01/12/2026",
     "igovState": null,
     "previousLocation": "SME / PA",
-    "notificationReason": "Notificação anterior: verificar empenho, AL, contrato e demais documentos. Documentos reapresentados, nota técnica do Controle e liquidação anexadas; processo na Tesouraria da Educação."
+    "notificationReason": "Notificação anterior: verificar empenho, AL, contrato e demais documentos. Documentos reapresentados, nota técnica do Controle e liquidação anexadas; processo na Tesouraria da Educação.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "Controladoria / Análise PG",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "12",
@@ -1259,7 +1279,12 @@
     "notificationReason": "",
     "evidence": "Consulta individual ao iGov em 02/12/2026. Localização atual: SEFIN / Gabinete. Peças e movimentações verificadas; pagamento não confirmado. Assinaturas anteriores concluídas; nota técnica do Controle e liquidação anexadas.",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "previousLocation": "SME / PA"
+    "previousLocation": "SME / PA",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.609",
@@ -1277,7 +1302,12 @@
     "notificationReason": "Anexar três orçamentos do defletor do radiador e registro fotográfico que permita identificar sua marca e modelo.",
     "evidence": "Consulta individual ao iGov em 02/12/2026. Localização atual: Administração / Departamento de Frotas. Notificação do Controle de 02/12/2026 lida: três orçamentos e fotos do defletor do radiador com marca e modelo. Sem comprovante de pagamento.",
     "action": "Solicitar os três orçamentos e as fotografias do defletor do radiador com identificação de marca e modelo; juntar os documentos ao processo e encaminhar para reanálise do Controle.",
-    "previousLocation": "SME / PA"
+    "previousLocation": "SME / PA",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "870",
@@ -1295,7 +1325,12 @@
     "notificationReason": "",
     "evidence": "Consulta individual ao iGov em 02/12/2026. Localização atual: SEFIN / Gabinete. Peças e movimentações verificadas; pagamento não confirmado. Assinaturas anteriores concluídas; nota técnica do Controle e liquidação anexadas.",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "previousLocation": "SME / PA"
+    "previousLocation": "SME / PA",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.396",
@@ -1313,7 +1348,12 @@
     "notificationReason": "Anexar fotografias dos pneus que permitam identificar a marca e o modelo.",
     "evidence": "Consulta individual ao iGov em 02/12/2026. Localização atual: SME / Frotas. Notificação do Controle de 01/12/2026 lida: fotografias dos pneus com identificação de marca e modelo. Sem comprovante de pagamento.",
     "action": "Juntar fotografias dos pneus em que seja possível identificar marca e modelo e encaminhar para reanálise do Controle.",
-    "previousLocation": "SME / PA"
+    "previousLocation": "SME / PA",
+    "lastSentDate": "01/12/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "9",
@@ -1330,7 +1370,12 @@
     "igovState": "Transferido",
     "notificationReason": "",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas."
+    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.544",
@@ -1347,7 +1392,12 @@
     "igovState": "Transferido",
     "notificationReason": "",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas."
+    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "11",
@@ -1364,7 +1414,12 @@
     "igovState": "Transferido",
     "notificationReason": "",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas."
+    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   },
   {
     "note": "168.606",
@@ -1381,6 +1436,11 @@
     "igovState": "Transferido",
     "notificationReason": "",
     "action": "Acompanhar a autorização no Gabinete da SEFIN e o encaminhamento à Tesouraria da Educação para pagamento.",
-    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas."
+    "evidence": "Consulta individual ao iGov em 02/12/2026. Processo criado por Lucas em 30/11/2026. Localização atual: SEFIN / Gabinete. Nota técnica do Controle e liquidação anexadas; sem comprovante de pagamento nas peças listadas.",
+    "lastSentDate": "30/11/2026",
+    "lastSentDestination": "SME / Frotas",
+    "sentBy": "Lucas Lacerda ribeiro",
+    "sentCheckedDate": "02/12/2026",
+    "sentEvidence": "Último envio de Lucas confirmado na caixa Transferidos do perfil Processos Administrativos e nas movimentações individuais do processo em 02/12/2026."
   }
 ]
